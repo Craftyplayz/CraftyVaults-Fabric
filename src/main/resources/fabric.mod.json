@@ -3,7 +3,7 @@
 	"id": "craftyvaults",
 	"version": "${version}",
 	"name": "CraftyVaults",
-	"description": "Shows all your CraftyVaults vault pages in one scrollable screen.",
+	"description": "View and edit all your CraftyVaults vault pages in one screen.",
 	"authors": ["CraftyPlayz"],
 	"environment": "client",
 	"entrypoints": {
